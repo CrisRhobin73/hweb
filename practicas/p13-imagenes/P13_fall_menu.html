@@ -10,7 +10,7 @@
       font-size: 100%;
       line-height: 175%;
       margin: 0 15% 0;
- 
+
       background: hsl(180, 65%, 83%) url(./images/blackgoose.png) center 100px no-repeat fixed;
     }
     #header {
@@ -18,8 +18,19 @@
       padding: 3em 1em 2em 1em;
       text-align: center;
 
-    
-      background: rgba(255, 255, 255, 0.5) url(./images/purpledot.png) center top repeat-x fixed;
+      background-color: rgba(255, 255, 255, 0.5);
+      background-image:
+        url(./images/purpledot.png),
+        url(./images/purpledot.png),
+        url(./images/gooseshadow.png);
+      background-repeat:
+        repeat-y,
+        repeat-y,
+        no-repeat;
+      background-position:
+        left top,
+        right top,
+        90% bottom;
     }
     h1, h2, #info {
       text-align: center;
